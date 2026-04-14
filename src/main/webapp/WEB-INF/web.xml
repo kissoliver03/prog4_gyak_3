@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <servlet>
+        <servlet-name>ListServlet</servlet-name>
+        <servlet-class>hu.pte.mik.prog4.zh1.servlet.ListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ListServlet</servlet-name>
+        <url-pattern>/list</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>AddServlet</servlet-name>
+        <servlet-class>hu.pte.mik.prog4.zh1.servlet.AddServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddServlet</servlet-name>
+        <url-pattern>/add</url-pattern>
+    </servlet-mapping>
+
+
+
+    <filter>
+        <filter-name>Filter</filter-name>
+        <filter-class>hu.pte.mik.prog4.zh1.filter.Filter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>Filter</filter-name>
+        <url-pattern>/add</url-pattern>
+    </filter-mapping>
+    
+</web-app>
